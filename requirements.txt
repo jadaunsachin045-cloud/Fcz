@@ -1,0 +1,1 @@
+Flask==3.1.0\ngunicorn==23.0.0\nPillow>=10.0.0\nnumpy>=1.24.0\nimageio>=2.34.0\nimageio-ffmpeg>=0.5.1\n
